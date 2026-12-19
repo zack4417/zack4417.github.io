@@ -340,6 +340,30 @@
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
+/* Animated project covers keep their full frame visible. */
+.project-card .card-image picture,
+.project-card .card-image picture img {
+  display: block;
+  width: 100%;
+}
+
+.project-card .card-image picture img {
+  height: auto;
+  object-fit: contain;
+}
+
+.project-media-caption {
+  margin: 0;
+  padding: 0.5rem 1rem 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #687381;
+}
+
+.dark .project-media-caption {
+  color: #b8c3ce;
+}
+
 /* Contact */
 #contact .fa-2x {
   opacity: 0.85;
